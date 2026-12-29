@@ -15,7 +15,7 @@
   },
   "dependencies": {
     "@creit.tech/stellar-wallets-kit": "2.8.0",
-    "@fontsource-variable/schibsted-grotesk": "^5.2.0",
+    "@fontsource-variable/schibsted-grotesk": "^6.0.0",
     "@recurpay/checkout": "workspace:*",
     "@recurpay/sdk": "workspace:*",
     "@stellar/stellar-sdk": "17.5.0",
