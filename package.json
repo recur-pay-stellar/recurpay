@@ -23,7 +23,7 @@
     "@playwright/test": "1.66.1",
     "@recurpay/sdk": "workspace:*",
     "@stellar/stellar-sdk": "17.5.0",
-    "@types/node": "^22.19.0",
+    "@types/node": "^26.6.12",
     "eslint": "^9.39.0",
     "tsup": "9.0.0",
     "tsx": "^4.21.0",
